@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Arduino
+*.hex
+*.elf
+*.bin
+
+# ESP32 build
+build/
+*.o
+*.a
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.temp
+
+# Android Studio (if source code is added later)
+.gradle/
+local.properties
+captures/
+*.iml
+
+# Generated APKs
+# (Remove this line if you want to keep the APK tracked)
+# *.apk
